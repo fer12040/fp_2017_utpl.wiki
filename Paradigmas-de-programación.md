@@ -1,0 +1,20 @@
+### PARADIGMAS DE PROGRAMACION
+Representan un enfoque particular o filosofía para diseñar soluciones. Los paradigmas difieren unos de otros, en los conceptos y la forma de abstraer los elementos involucrados en un problema, así como en los pasos que integran su solución del problema, en otras palabras, el cómputo.
+Tiene una estrecha relación con la formalización de determinados lenguajes en su momento de definición. Es un estilo de programación empleado. Analizaremos algunos tipos de paradigmas a continuación:
+*  **Paradigma imperativo:_** Consiste en determinar que datos son requeridos para el cálculo, asociar estoa a direcciones de memoria y efectuar paso a paso una secuencia de transformaciones en los datos almacenados de tal forma que el estado final reprecente un resultado correcto.Se bas en 3 puntos fundamentales:
+1. celda de memoria variable.
+2. operaciones de asignacion. 
+3. operaciones de repeticion. 
+> Sus ventajas estan principalmente en su simplicidad, la reutilizacion de el mismo codigo en diferentesmlugares sin copiarlo, fácil de segir la pista al flujo del programa, etc. Entre sus desventajas tenemos la exposición en su totalidad de los datos del programa, lo q hace q no haya seguridad para los datos, dificultad para relacionarse con los objetos del mundo real.
+Este tipo de paradigma se usa en aplicasiones como nóminas, inteligencia artificial, cajeros automaticos, aplicasiones en linea y en tiempo real, etc. Ejemplos de lenguajes puros de este paradigma serían el C, BASIC o Pascal.!> ![](http://3.bp.blogspot.com/-qcaileyg414/UTTL_FysliI/AAAAAAAAABY/qGB_AYpWCSI/s1600/C2.jpg)
+*  **Paradigma orientado a objetos:_** Los objetos son entidades que combinan datos, procedimientos o métodos para realizar tareas aunque los datos esten separados y sin relación, creando módulos más fáciles de escribir, mantener y reutilizar que seria una de sus ventajas(Universidad de Antioquia), Ejemplos de lenguajes tenemos al C++, java, etc.![](https://compu2poo.files.wordpress.com/2013/11/poo11.jpg)
+*  **Paradigma lógico:_** Se definen reglas lógicas a traves de un motor de inferencias lógicas para resolver los problemas planteados por el programa. Ejemplo prolog 
+* **Paradigma multiparadigma:_** Es el uso de dos o más paradigmas dentro de un programa. ejemplo: pyton es orientado a objetos e imperativo
+* **programación funcional;:** Constituido por funciones puramente matemáticas, con caracteristicas propias como la no existencia de asignacion de variables y la falta de construcciones estructuradas, las instrucciones de repeticiones se llevan a cabo por medio de funciones recursivas.
+* **Programación declarativa:_** Basada den un conjunto de condiciones, proposiciones, afirmaciones, restricciones, ecuaciones que describen el problema y detallan su cituación, se detalla en descubrir la propiedades de la solución buscada.
+* **Programación con restrigciones:_** Se basa en buscar un estado en que una gran cantidad de restricciones sean satisfechas simultaneamente para obtener una solución.
+* **Programacion dirigida por eventos:_** Quiere decir que la ejecución de sus programas van determinados por los sucesos que ocurrar en el sistema, definidos por el usuario o que ellos mismo los provoquen, se ejecutan haste terminar un bloque de código o evento. Ejemplo: Si el evento consiste en que el usuario haga clic en el boton play de un reproductor de video, este se ejecut hasta finalizar o se bloquea por la ejecusión de un nuevo evento.
+* **Otros paradigmas**
+* **Computacin en la nube:_** permite ofrecer servivios a travez de internet, lo que hace que diversos usuarios puedan acceder a diversos recursos informáticos sin saber a gestión del prestador de servicio.
+* **Programacion orientada a aspectos:_** trata de eliminar las dependencias entre módulos, eliminando la dispersión de código, dando resultados más comprencibles y adaptables.
+* Existen varias tecnologías con el mismo objetivo, por elo se utilixa el término **POA** para relacionar este tipo de tecnologías como los métodos adaptivos, los filtros de composición, la programación orientada a sujetos, etc.
